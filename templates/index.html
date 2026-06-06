@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <!-- College Header -->
+    <div class="header">
+        <img src="/static/logo.png" alt="NEC Engineering College Logo">
+    </div>
+
+    <h1>Student Management System</h1>
+
+    <div class="form-container">
+
+        <input type="text"
+               id="name"
+               placeholder="Student Name">
+
+        <input type="number"
+               id="marks"
+               placeholder="Marks">
+
+        <input type="number"
+               id="attendance"
+               placeholder="Attendance (0 = Absent, 1 = Present)">
+
+        <button id="addBtn"
+                onclick="addStudent()">
+            Add Student
+        </button>
+
+    </div>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Marks</th>
+                <th>Attendance</th>
+                <th>Prediction</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentTable">
+
+        </tbody>
+
+    </table>
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>

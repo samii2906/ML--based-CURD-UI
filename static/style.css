@@ -1,0 +1,133 @@
+/* Body */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #eaf6ff;
+}
+
+/* Header */
+
+.header {
+    text-align: center;
+    background: white;
+    padding: 10px;
+    border-bottom: 4px solid purple;
+    margin-bottom: 20px;
+}
+
+.header img {
+    max-width: 700px;
+    width: 100%;
+    height: auto;
+}
+
+/* Title */
+
+h1 {
+    text-align: center;
+    color: #4b0082;
+    margin-bottom: 25px;
+}
+
+/* Form Container */
+
+.form-container {
+    text-align: center;
+    margin-bottom: 25px;
+    background: white;
+    padding: 20px;
+    border: 2px solid #99ccff;
+    border-radius: 10px;
+}
+
+/* Inputs */
+
+input {
+    padding: 10px;
+    margin: 5px;
+    border: 2px solid #99ccff;
+    border-radius: 5px;
+    width: 200px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3399ff;
+}
+
+/* Add Student Button */
+
+#addBtn {
+    padding: 10px 18px;
+    background: white;
+    color: #0066cc;
+    border: 2px solid #66b3ff;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#addBtn:hover {
+    background: #d9ecff;
+}
+
+/* Table */
+
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+    border: 3px solid purple;
+}
+
+/* Table Header */
+
+th {
+    background: purple;
+    color: white;
+    padding: 12px;
+    border: 2px solid purple;
+}
+
+/* Table Cells */
+
+td {
+    padding: 10px;
+    text-align: center;
+    border: 2px solid purple;
+}
+
+/* Edit Button */
+
+.edit-btn {
+    background: royalblue;
+    color: white;
+    border: 3px solid #003399;
+    padding: 8px 15px;
+    margin-right: 5px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.edit-btn:hover {
+    background: #003399;
+}
+
+/* Delete Button */
+
+.delete-btn {
+    background: royalblue;
+    color: white;
+    border: 3px solid #003399;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #003399;
+}
